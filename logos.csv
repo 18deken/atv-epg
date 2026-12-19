@@ -55,7 +55,7 @@ num,nombre,url,modo
 113,Claro Sports,https://i.imgur.com/n0kd17r.png,auto
 114,TVC Deportes,https://upload.wikimedia.org/wikipedia/commons/e/e8/TVCDeportes.png,calado
 115,AYM Sports,https://i.imgur.com/yu3Bpbd.png,auto
-117,PX Sports,https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/PX_Sports_-_Logo.png/960px-PX_Sports_-_Logo.png,auto
+117,PX Sports,https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/PX_Sports_-_Logo.png/960px-PX_Sports_-_Logo.png,calado
 118,NFL Network,https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png,auto
 119,Golf Channel,https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Golf_Channel_logo_2025.svg/960px-Golf_Channel_logo_2025.svg.png,auto
 120,Real Madrid TV,https://i.imgur.com/5pMo7dL.png,auto
@@ -81,7 +81,7 @@ num,nombre,url,modo
 224,Universal Reality,https://i.imgur.com/mqfUD1R.png,auto
 225,Universal TV,https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png,auto
 226,AMC,https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png,auto
-228,Sony,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png,auto
+228,Sony,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png,calado
 229,AXN,https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png,auto
 230,Warner TV,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png,auto
 231,FX,https://i.ibb.co/35wTxjfF/IMG-2451.png,auto
@@ -113,14 +113,14 @@ num,nombre,url,modo
 400,CNN en Español,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png,auto
 401,CNN Internacional,https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CNN-International-Logo.svg/960px-CNN-International-Logo.svg.png,auto
 402,HLN,https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/HLN_2023.webp/960px-HLN_2023.webp,auto
-403,Fox News,https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png,auto
+403,Fox News,https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png,calado
 404,Bloomberg,https://i.imgur.com/R7FCaB5.png,auto
 405,BBC World News,https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/BBC-logo_2000_X_1125_Transparent.png,auto
 406,DW,https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/960px-Deutsche_Welle_symbol_2012.svg.png,auto
 407,NTN24,https://i.imgur.com/UoKmSAP.png,auto
 408,NHK World,https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png,auto
 500,Cartoon Network,https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png,auto
-501,Cartoonito,https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png,auto
+501,Cartoonito,https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png,calado
 502,Tooncast,https://i.imgur.com/3yXRbQy.png,auto
 503,Disney Channel,https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png,auto
 504,Disney Junior,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png,auto
