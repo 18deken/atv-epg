@@ -1,0 +1,144 @@
+1	Azteca Uno	silueta
+2	Las Estrellas	calado
+5	Canal 5	silueta
+7	Azteca 7	silueta
+9	Nu9ve	silueta
+11	Canal Once	silueta
+20	TV UNAM	silueta
+22	Canal 22	silueta
+23	Canal 22 Internacional	silueta
+24	Aprende TV	silueta
+34	Mexiquense TV	silueta
+40	ADN 40	silueta
+41	Multimedios Plus	silueta
+42	Excélsior TV	silueta
+44	Milenio TV	silueta
+45	Telefórmula	silueta
+46	MVS TV	silueta
+48	Unicable	silueta
+50	Distrito Comedia	silueta
+51	Az Corazón	silueta
+52	Az Mundo	silueta
+53	Az Clic	silueta
+54	Telemundo	silueta
+55	Golden	silueta
+56	Golden Plus	silueta
+57	Golden Edge	silueta
+58	Golden Premier	silueta
+59	Golden Premier 2	silueta
+60	Golden Multiplex	silueta
+62	Cinema Platino	silueta
+63	Az Cinema	silueta
+70	Telehit	calado
+71	Telehit Música	silueta
+73	Bandamax	silueta
+74	Exa TV	silueta
+75	Vibra TV	silueta
+76	HTV	silueta
+79	MTV 80s	silueta
+80	MTV 00s	silueta
+81	NickMusic	silueta
+100	TUDN	silueta
+101	Azteca Deportes	silueta
+103	ESPN 2	silueta
+108	Fox Sports 3	silueta
+109	Fox Sports Premium	silueta
+110	Sky Sports	silueta
+111	Sky Sports 16	silueta
+113	Claro Sports	silueta
+114	TVC Deportes	silueta
+115	AYM Sports	silueta
+120	Real Madrid TV	silueta
+121	Outdoor Channel	silueta
+206	HBO Xtreme	silueta
+220	Universal Cinema	silueta
+221	Universal Premiere	silueta
+222	Universal Comedy	silueta
+223	Universal Crime	silueta
+224	Universal Reality	silueta
+231	FX	silueta
+233	Sky One	silueta
+241	Elgourmet	silueta
+242	¡HOLA! TV	silueta
+244	Pánico	silueta
+245	Canal a+	silueta
+247	bitMe	silueta
+248	Film & Arts	calado
+249	Europa Europa	silueta
+303	Discovery Theater	silueta
+304	Discovery World	silueta
+305	Animal Planet	silueta
+309	WOBI	silueta
+401	CNN Internacional	silueta
+402	HLN	silueta
+404	Bloomberg	silueta
+405	BBC World News	calado
+407	NTN24	silueta
+408	NHK World	calado
+502	Tooncast	silueta
+505	Nickelodeon	silueta
+506	Nick Jr.	silueta
+507	TeenNick	silueta
+508	Discovery Kids	silueta
+509	Baby TV	silueta
+510	BabyFirst	silueta
+600	Caracol Internacional	calado
+601	Telefe Internacional	silueta
+602	TV Chile	silueta
+606	Galicia TV	silueta
+607	RAI Italia	silueta
+608	TV5Monde	silueta
+701	María Visión	silueta
+702	Enlace	silueta
+
+FALLARON:
+77	MTV	HTTP Error 429: Too many requests (76af2b0)
+82	VH1	HTTP Error 429: Too many requests (76af2b0)
+102	ESPN	HTTP Error 429: Too many requests (76af2b0)
+104	ESPN 3	HTTP Error 429: Too many requests (76af2b0)
+106	Fox Sports	HTTP Error 429: Too many requests (76af2b0)
+107	Fox Sports 2	HTTP Error 429: Too many requests (76af2b0)
+117	PX Sports	HTTP Error 429: Too many requests (76af2b0)
+118	NFL Network	HTTP Error 429: Too many requests (76af2b0)
+119	Golf Channel	HTTP Error 429: Too many requests (76af2b0)
+200	HBO	HTTP Error 429: Too many requests (76af2b0)
+201	HBO 2	HTTP Error 429: Too many requests (76af2b0)
+203	HBO Family	HTTP Error 429: Too many requests (76af2b0)
+204	HBO Signature	HTTP Error 429: Too many requests (76af2b0)
+205	HBO Pop	HTTP Error 429: Too many requests (76af2b0)
+207	HBO Mundi	HTTP Error 429: Too many requests (76af2b0)
+210	Cinemax	HTTP Error 429: Too many requests (76af2b0)
+211	Cinecanal	HTTP Error 429: Too many requests (76af2b0)
+212	Space	HTTP Error 429: Too many requests (76af2b0)
+213	TNT	HTTP Error 429: Too many requests (76af2b0)
+215	TNT Novelas	HTTP Error 429: Too many requests (76af2b0)
+216	TCM	HTTP Error 429: Too many requests (76af2b0)
+218	Star Channel	HTTP Error 429: Too many requests (76af2b0)
+225	Universal TV	HTTP Error 429: Too many requests (76af2b0)
+226	AMC	HTTP Error 429: Too many requests (76af2b0)
+228	Sony	HTTP Error 429: Too many requests (76af2b0)
+229	AXN	HTTP Error 429: Too many requests (76af2b0)
+230	Warner TV	HTTP Error 429: Too many requests (76af2b0)
+232	USA Network	HTTP Error 429: Too many requests (76af2b0)
+234	Comedy Central	HTTP Error 429: Too many requests (76af2b0)
+235	E!	HTTP Error 429: Too many requests (76af2b0)
+236	Lifetime	HTTP Error 429: Too many requests (76af2b0)
+237	A&E	HTTP Error 429: Too many requests (76af2b0)
+238	TLC	HTTP Error 429: Too many requests (76af2b0)
+240	Investigation Discovery	HTTP Error 429: Too many requests (76af2b0)
+246	Atreseries	HTTP Error 429: Too many requests (76af2b0)
+300	Discovery Channel	HTTP Error 429: Too many requests (76af2b0)
+301	Discovery Science	HTTP Error 429: Too many requests (76af2b0)
+302	Discovery Turbo	HTTP Error 429: Too many requests (76af2b0)
+306	National Geographic	HTTP Error 429: Too many requests (76af2b0)
+307	History	HTTP Error 429: Too many requests (76af2b0)
+400	CNN en Español	HTTP Error 429: Too many requests (76af2b0)
+403	Fox News	HTTP Error 429: Too many requests (76af2b0)
+406	DW	HTTP Error 429: Too many requests (76af2b0)
+500	Cartoon Network	HTTP Error 429: Too many requests (76af2b0)
+501	Cartoonito	HTTP Error 429: Too many requests (76af2b0)
+503	Disney Channel	HTTP Error 429: Too many requests (76af2b0)
+504	Disney Junior	HTTP Error 429: Too many requests (76af2b0)
+604	Antena 3	HTTP Error 429: Too many requests (76af2b0)
+609	DW Alemán	HTTP Error 429: Too many requests (76af2b0)
+700	EWTN	HTTP Error 429: Too many requests (76af2b0)
