@@ -6,14 +6,14 @@ num,nombre,url,modo
 9,Nu9ve,https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Nueve_%282018_logo%29.png/960px-Nueve_%282018_logo%29.png,auto
 11,Canal Once,https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png,auto
 20,TV UNAM,https://i.imgur.com/ayg5kRM.png,auto
-22,Canal 22,https://i.imgur.com/MeIfhXp.png,auto
-23,Canal 22 Internacional,https://i.imgur.com/D9aO5do.png,auto
+22,Canal 22,https://i.imgur.com/MeIfhXp.png,calado
+23,Canal 22 Internacional,https://i.imgur.com/D9aO5do.png,calado
 24,Aprende TV,https://i.imgur.com/nK194u8.png,auto
 34,Mexiquense TV,https://i.imgur.com/iVfzakA.png,auto
 40,ADN 40,https://i.imgur.com/Og17U9N.png,auto
-41,Multimedios Plus,https://i.imgur.com/iLxfYiq.png,auto
+41,Multimedios Plus,https://i.imgur.com/iLxfYiq.png,calado
 42,Excélsior TV,https://i.imgur.com/bJpjfpt.png,auto
-44,Milenio TV,https://i.imgur.com/TG1T5Oh.png,auto
+44,Milenio TV,https://i.imgur.com/TG1T5Oh.png,calado
 45,Telefórmula,https://i.imgur.com/y0a0xwY.png,auto
 46,MVS TV,https://i.imgur.com/TcB37yV.png,auto
 48,Unicable,https://i.imgur.com/MnH8XKh.png,auto
@@ -33,27 +33,27 @@ num,nombre,url,modo
 70,Telehit,https://i.imgur.com/NVxHxJn.png,auto
 71,Telehit Música,https://i.imgur.com/CofYjWh.png,auto
 73,Bandamax,https://i.imgur.com/4DfnOTA.png,auto
-74,Exa TV,https://i.imgur.com/JWOqr1a.png,auto
+74,Exa TV,https://i.imgur.com/JWOqr1a.png,calado
 75,Vibra TV,https://i.imgur.com/B1BhYod.png,auto
-76,HTV,https://i.imgur.com/NlKFNHS.png,auto
+76,HTV,https://i.imgur.com/NlKFNHS.png,calado
 77,MTV,https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png,auto
 79,MTV 80s,https://upload.wikimedia.org/wikipedia/commons/8/8e/MTV_80s_2022.png,auto
 80,MTV 00s,https://i.imgur.com/l5wBRfF.png,auto
 81,NickMusic,https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/NickMusic_Logo_%282023%29.png/960px-NickMusic_Logo_%282023%29.png,auto
 82,VH1,https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png,auto
 100,TUDN,https://i.imgur.com/oT5CAvd.png,auto
-101,Azteca Deportes,https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg,auto
+101,Azteca Deportes,https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg,claro
 102,ESPN,https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png,auto
 103,ESPN 2,https://i.imgur.com/00tsvjE.png,auto
 104,ESPN 3,https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png,auto
 106,Fox Sports,https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png,auto
 107,Fox Sports 2,https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/FS2_logo_2015.svg/960px-FS2_logo_2015.svg.png,auto
 108,Fox Sports 3,https://i.imgur.com/svwD4Tx.png,auto
-109,Fox Sports Premium,https://i.imgur.com/3lOZWeD.png,auto
-110,Sky Sports,https://i.imgur.com/9onSfMi.png,auto
-111,Sky Sports 16,https://i.imgur.com/SuTOqKi.png,auto
+109,Fox Sports Premium,https://i.imgur.com/3lOZWeD.png,calado
+110,Sky Sports,https://i.imgur.com/9onSfMi.png,calado
+111,Sky Sports 16,https://i.imgur.com/SuTOqKi.png,calado
 113,Claro Sports,https://i.imgur.com/n0kd17r.png,auto
-114,TVC Deportes,https://upload.wikimedia.org/wikipedia/commons/e/e8/TVCDeportes.png,auto
+114,TVC Deportes,https://upload.wikimedia.org/wikipedia/commons/e/e8/TVCDeportes.png,calado
 115,AYM Sports,https://i.imgur.com/yu3Bpbd.png,auto
 117,PX Sports,https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/PX_Sports_-_Logo.png/960px-PX_Sports_-_Logo.png,auto
 118,NFL Network,https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png,auto
@@ -86,15 +86,15 @@ num,nombre,url,modo
 230,Warner TV,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png,auto
 231,FX,https://i.ibb.co/35wTxjfF/IMG-2451.png,auto
 232,USA Network,https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png,auto
-233,Sky One,https://i.imgur.com/09ULZIq.png,auto
+233,Sky One,https://i.imgur.com/09ULZIq.png,calado
 234,Comedy Central,https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png,auto
 235,E!,https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/E%21_Logo_Flat_2012.svg/960px-E%21_Logo_Flat_2012.svg.png,auto
 236,Lifetime,https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png,auto
 237,A&E,https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png,auto
 238,TLC,https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png,auto
 240,Investigation Discovery,https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png,auto
-241,Elgourmet,https://i.imgur.com/ByMyRI9.png,auto
-242,¡HOLA! TV,https://i.imgur.com/zfVbp7d.png,auto
+241,Elgourmet,https://i.imgur.com/ByMyRI9.png,calado
+242,¡HOLA! TV,https://i.imgur.com/zfVbp7d.png,calado
 244,Pánico,https://i.imgur.com/XOJzlfS.png,auto
 245,Canal a+,https://i.imgur.com/TWk9gfd.png,auto
 246,Atreseries,https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png,auto
@@ -135,7 +135,7 @@ num,nombre,url,modo
 602,TV Chile,https://i.imgur.com/oYFto0V.png,auto
 604,Antena 3,https://upload.wikimedia.org/wikipedia/commons/8/83/Antena3Internacional2025.png,auto
 606,Galicia TV,https://i.imgur.com/s59AaqG.png,auto
-607,RAI Italia,https://i.imgur.com/1nN4rEP.png,auto
+607,RAI Italia,https://i.imgur.com/1nN4rEP.png,calado
 608,TV5Monde,https://i.imgur.com/x8rjGhp.png,auto
 609,DW Alemán,https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/960px-Deutsche_Welle_symbol_2012.svg.png,auto
 700,EWTN,https://upload.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/960px-EWTN_Logo_and_Wordmark_%282016%29.svg.png,auto

@@ -10,17 +10,30 @@ modo:
   claro     solo las partes claras quedan blancas (logos con letras blancas sobre fondo de color)
   oscuro    solo las partes oscuras quedan blancas (letras negras sobre fondo claro)
 """
-import csv, io, os, sys, urllib.request
+import csv, io, json, os, sys, time, urllib.error, urllib.request
 from PIL import Image, ImageFilter
 import numpy as np
 
 OUT = "logos"
 H, WMAX = 128, 384
-UA = {"User-Agent": "Mozilla/5.0 (atv-epg logos; github actions)"}
+# Wikimedia pide un User-Agent con contacto y no más de una petición a la vez, sin prisa
+UA = {"User-Agent": "atv-epg-logos/1.0 (https://github.com/18deken/atv-epg) python-urllib"}
+_last = {}
 
 def fetch(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-        return r.read()
+    host = url.split("/")[2]
+    for intento in range(6):
+        wait = 2.0 if "wikimedia" in host else 0.3
+        dt = time.time() - _last.get(host, 0)
+        if dt < wait: time.sleep(wait - dt)
+        _last[host] = time.time()
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or intento == 5: raise
+            ra = e.headers.get("Retry-After")
+            time.sleep(min(60, float(ra) if ra and ra.isdigit() else 5 * (intento + 1)))
 
 def to_rgba(data):
     im = Image.open(io.BytesIO(data))
@@ -94,16 +107,22 @@ def save(alpha, path):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
+    hechos = json.load(open(f"{OUT}/hechos.json")) if os.path.exists(f"{OUT}/hechos.json") else {}
     ok, bad, rep = 0, [], []
     for row in csv.DictReader(open("logos.csv", encoding="utf-8")):
         n, url, modo = row["num"], row["url"].strip(), (row.get("modo") or "auto").strip()
+        firma = url + "|" + modo
+        if hechos.get(n, {}).get("firma") == firma and os.path.exists(f"{OUT}/{n}.png"):
+            ok += 1; rep.append(f"{n}\t{row['nombre']}\t{hechos[n]['usado']}"); continue
         try:
             a = to_rgba(fetch(url))
             alpha, used = process(a, modo)
             save(alpha, f"{OUT}/{n}.png"); ok += 1
             rep.append(f"{n}\t{row['nombre']}\t{used}")
+            hechos[n] = {"firma": firma, "usado": used}
         except Exception as e:
             bad.append(f"{n}\t{row['nombre']}\t{e}")
+    json.dump(hechos, open(f"{OUT}/hechos.json", "w"), indent=0, sort_keys=True)
     open(f"{OUT}/reporte.txt", "w", encoding="utf-8").write("\n".join(rep) + "\n\nFALLARON:\n" + "\n".join(bad) + "\n")
     print(f"{ok} logos listos, {len(bad)} fallaron"); print("\n".join(bad))
 
