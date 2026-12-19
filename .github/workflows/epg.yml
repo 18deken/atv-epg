@@ -1,5 +1,8 @@
 name: Guías para ATV+
 on:
+  workflow_run:
+    workflows: ["Logos en blanco para ATV+"]
+    types: [completed]
   schedule:
     - cron: "47 12 * * *"   # todos los días después de que epgshare01 actualiza (~11:40 UTC)
   workflow_dispatch: {}
@@ -24,6 +27,8 @@ jobs:
           python-version: "3.12"
       - name: Partir guías por canal
         run: python3 split.py
+      - name: Logos en blanco
+        run: if [ -d logos ]; then cp -r logos site/logos; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
