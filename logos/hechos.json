@@ -35,6 +35,10 @@
 "firma": "https://i.imgur.com/svwD4Tx.png|auto",
 "usado": "silueta"
 },
+"109": {
+"firma": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/fox-sports-premium-mx.png|auto",
+"usado": "calado"
+},
 "11": {
 "firma": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png|auto",
 "usado": "silueta"
@@ -135,6 +139,10 @@
 "firma": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png|auto",
 "usado": "silueta"
 },
+"22": {
+"firma": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/canal-22-mx.png|auto",
+"usado": "silueta"
+},
 "220": {
 "firma": "https://i.imgur.com/XxfET68.png|auto",
 "usado": "silueta"
@@ -171,6 +179,10 @@
 "firma": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png|auto",
 "usado": "silueta"
 },
+"23": {
+"firma": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/canal-22-mx.png|auto",
+"usado": "silueta"
+},
 "230": {
 "firma": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png|auto",
 "usado": "silueta"
@@ -182,6 +194,10 @@
 "232": {
 "firma": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png|auto",
 "usado": "silueta"
+},
+"233": {
+"firma": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-one-uk.png|auto",
+"usado": "calado"
 },
 "234": {
 "firma": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png|auto",
@@ -210,6 +226,14 @@
 "240": {
 "firma": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png|auto",
 "usado": "silueta"
+},
+"241": {
+"firma": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/el-gourmet-ar.png|auto",
+"usado": "silueta"
+},
+"242": {
+"firma": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/hola-tv-ar.png|auto",
+"usado": "calado"
 },
 "244": {
 "firma": "https://i.imgur.com/XOJzlfS.png|auto",
@@ -314,6 +338,10 @@
 "408": {
 "firma": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png|auto",
 "usado": "calado"
+},
+"41": {
+"firma": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/mexico/multimedios-mx.png|auto",
+"usado": "silueta"
 },
 "42": {
 "firma": "https://i.imgur.com/bJpjfpt.png|auto",
@@ -489,6 +517,10 @@
 },
 "75": {
 "firma": "https://i.imgur.com/B1BhYod.png|auto",
+"usado": "silueta"
+},
+"76": {
+"firma": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/htv-ar.png|auto",
 "usado": "silueta"
 },
 "77": {

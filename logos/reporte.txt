@@ -5,9 +5,12 @@
 9	Nu9ve	silueta
 11	Canal Once	silueta
 20	TV UNAM	silueta
+22	Canal 22	silueta
+23	Canal 22 Internacional	silueta
 24	Aprende TV	silueta
 34	Mexiquense TV	silueta
 40	ADN 40	silueta
+41	Multimedios Plus	silueta
 42	Excélsior TV	silueta
 45	Telefórmula	silueta
 46	MVS TV	silueta
@@ -29,6 +32,7 @@
 71	Telehit Música	silueta
 73	Bandamax	silueta
 75	Vibra TV	silueta
+76	HTV	silueta
 77	MTV	calado
 79	MTV 80s	silueta
 80	MTV 00s	silueta
@@ -42,6 +46,7 @@
 106	Fox Sports	silueta
 107	Fox Sports 2	calado
 108	Fox Sports 3	silueta
+109	Fox Sports Premium	calado
 113	Claro Sports	silueta
 114	TVC Deportes	calado
 115	AYM Sports	silueta
@@ -76,12 +81,15 @@
 230	Warner TV	silueta
 231	FX	silueta
 232	USA Network	silueta
+233	Sky One	calado
 234	Comedy Central	silueta
 235	E!	silueta
 236	Lifetime	silueta
 237	A&E	silueta
 238	TLC	calado
 240	Investigation Discovery	silueta
+241	Elgourmet	silueta
+242	¡HOLA! TV	calado
 244	Pánico	silueta
 245	Canal a+	silueta
 246	Atreseries	silueta
@@ -129,16 +137,4 @@
 702	Enlace	silueta
 
 FALLARON:
-22	Canal 22	HTTP Error 429: Unknown Error
-23	Canal 22 Internacional	HTTP Error 429: Unknown Error
-41	Multimedios Plus	HTTP Error 429: Unknown Error
-44	Milenio TV	HTTP Error 429: Unknown Error
-74	Exa TV	HTTP Error 429: Unknown Error
-76	HTV	HTTP Error 429: Unknown Error
-109	Fox Sports Premium	HTTP Error 429: Unknown Error
-110	Sky Sports	HTTP Error 429: Unknown Error
-111	Sky Sports 16	HTTP Error 429: Unknown Error
-233	Sky One	HTTP Error 429: Unknown Error
-241	Elgourmet	HTTP Error 429: Unknown Error
-242	¡HOLA! TV	HTTP Error 429: Unknown Error
-607	RAI Italia	HTTP Error 429: Unknown Error
+
