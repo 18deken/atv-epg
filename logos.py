@@ -22,8 +22,8 @@ _last = {}
 
 def fetch(url):
     host = url.split("/")[2]
-    for intento in range(6):
-        wait = 2.0 if "wikimedia" in host else 0.3
+    for intento in range(8):
+        wait = 2.5 if ("wikimedia" in host or "imgur" in host) else 0.5
         dt = time.time() - _last.get(host, 0)
         if dt < wait: time.sleep(wait - dt)
         _last[host] = time.time()
@@ -31,9 +31,9 @@ def fetch(url):
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 503) or intento == 5: raise
+            if e.code not in (429, 503) or intento == 7: raise
             ra = e.headers.get("Retry-After")
-            time.sleep(min(60, float(ra) if ra and ra.isdigit() else 5 * (intento + 1)))
+            time.sleep(min(90, float(ra) if ra and ra.isdigit() else 15 * (intento + 1)))
 
 def to_rgba(data):
     im = Image.open(io.BytesIO(data))
