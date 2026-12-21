@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """
 Logos de los canales de ATV+ en blanco monocromático con fondo transparente.
-Lee logos.csv (num, nombre, url, modo) y deja logos/<num>.png (alto 128 px, ancho proporcional, máximo 384).
+Lee logos.csv (num, nombre, url, modo) y deja logos/<num>.png
+(los que manda la app desde «Agregar/Editar canal» van con num = «u-<12 hex>», el sha1 del logo que guardaste;
+las imágenes subidas desde la app quedan en subidos/) (alto 128 px, ancho proporcional, máximo 384).
 
 modo:
   auto      decide solo (ver abajo)
