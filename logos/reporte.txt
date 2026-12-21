@@ -137,6 +137,8 @@
 702	Enlace	silueta
 u-5d5d83c4fff1	Imagen	silueta
 u-e53ca749c694	CBS8	silueta
+u-223b6c8e111b	Cozi TV	silueta
+u-10296b29abac	Canal Once	silueta
 
 FALLARON:
 
