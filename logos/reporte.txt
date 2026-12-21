@@ -143,6 +143,8 @@ u-d0e2073b7122	Milenio TV	silueta
 u-cd46778dae19	TLNovelas	silueta
 u-18a9a33076b1	Studio Universal	silueta
 u-a98f78a0e321	Adrenalina Sports	silueta
+u-6f37729fbd50	Sky Sports	silueta
+u-3d0ea0362adb	AMC Series	silueta
 
 FALLARON:
 
