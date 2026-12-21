@@ -147,6 +147,7 @@ u-6f37729fbd50	Sky Sports	silueta
 u-3d0ea0362adb	AMC Series	silueta
 u-3e4a36df1c76	Baby TV	silueta
 u-d95f5dfb5018	MTV 80s	silueta
+u-0b6daa41ad9b	Canal a+	calado
 
 FALLARON:
 u-a1b68e361fe3	AMC Series	vacío
