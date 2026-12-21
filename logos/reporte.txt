@@ -139,6 +139,10 @@ u-5d5d83c4fff1	Imagen	silueta
 u-e53ca749c694	CBS8	silueta
 u-223b6c8e111b	Cozi TV	silueta
 u-10296b29abac	Canal Once	silueta
+u-d0e2073b7122	Milenio TV	silueta
+u-cd46778dae19	TLNovelas	silueta
+u-18a9a33076b1	Studio Universal	silueta
+u-a98f78a0e321	Adrenalina Sports	silueta
 
 FALLARON:
 
