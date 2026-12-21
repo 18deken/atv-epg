@@ -145,6 +145,8 @@ u-18a9a33076b1	Studio Universal	silueta
 u-a98f78a0e321	Adrenalina Sports	silueta
 u-6f37729fbd50	Sky Sports	silueta
 u-3d0ea0362adb	AMC Series	silueta
+u-3e4a36df1c76	Baby TV	silueta
+u-d95f5dfb5018	MTV 80s	silueta
 
 FALLARON:
 
