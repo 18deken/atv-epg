@@ -154,6 +154,8 @@ u-b1bf0a426f14	Nación Deportes 3	silueta
 u-74e104b877a4	HBO Plus	silueta
 u-a52e93025634	Discovery Home & Health	silueta
 u-3e6f0f28174e	MTV	silueta
+u-5845cb908c4b	12 Tijuana	silueta
+u-a963cfa3e902	PBS	silueta
 
 FALLARON:
 u-a1b68e361fe3	AMC Series	vacío
