@@ -151,6 +151,8 @@ u-0b6daa41ad9b	Canal a+	calado
 u-0e28e91fcf8b	PX Sports	silueta
 u-552d2c5f5baa	Espn 4	silueta
 u-b1bf0a426f14	Nación Deportes 3	silueta
+u-74e104b877a4	HBO Plus	silueta
+u-a52e93025634	Discovery Home & Health	silueta
 
 FALLARON:
 u-a1b68e361fe3	AMC Series	vacío
