@@ -161,6 +161,8 @@ u-c98b38743885	ABC 10 San Diego	silueta
 u-9ee95926900c	Nu9ve	silueta
 u-a15670198c0a	Elgourmet	silueta
 u-e21d356d7f0b	Discovery Kids	silueta
+u-c0d210b5d049	Canal 14	silueta
+u-4e18f797e61c	Telemundo San Diego	silueta
 
 FALLARON:
 u-a1b68e361fe3	AMC Series	vacío
