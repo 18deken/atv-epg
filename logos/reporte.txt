@@ -163,6 +163,7 @@ u-a15670198c0a	Elgourmet	silueta
 u-e21d356d7f0b	Discovery Kids	silueta
 u-c0d210b5d049	Canal 14	silueta
 u-4e18f797e61c	Telemundo San Diego	silueta
+u-bc975ba562de	Nación Deportes Premium	silueta
 
 FALLARON:
 u-a1b68e361fe3	AMC Series	vacío
