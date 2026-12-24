@@ -167,6 +167,7 @@ u-bc975ba562de	Nación Deportes Premium	silueta
 u-a443b5c6ebea	Tooncast	silueta
 u-282623c8346e	Discovery Science	silueta
 u-74694af6954b	HTV	silueta
+u-caf61a3df255	Canal 33 Tijuana	silueta
 
 FALLARON:
 u-a1b68e361fe3	AMC Series	vacío
