@@ -174,6 +174,8 @@ u-7ebb8102b61e	N+ Foro	silueta
 u-d29b507fe953	Sky Sports 24	silueta
 u-c0a4553375b7	History 2	silueta
 u-b86d78a351b4	Meganoticias	silueta
+u-a63ceffedccc	BabyFirst	silueta
+u-f2713addfca8	Univision	silueta
 
 FALLARON:
 u-a1b68e361fe3	AMC Series	vacío
