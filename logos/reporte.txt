@@ -180,6 +180,7 @@ u-31096f2184f8	MTV Hits	silueta
 u-b8fa730c1b73	Sky Sports 16	silueta
 u-8025a3ec7d69	PSN	silueta
 u-2f8411e4cb0c	Cine Latino	silueta
+u-580ec15d7c77	TVE Internacional	silueta
 
 FALLARON:
 u-a1b68e361fe3	AMC Series	vacío
