@@ -182,6 +182,7 @@ u-8025a3ec7d69	PSN	silueta
 u-2f8411e4cb0c	Cine Latino	silueta
 u-580ec15d7c77	TVE Internacional	silueta
 u-53afb39af89e	Sony	silueta
+u-2d7d6307a511	Fox One	silueta
 
 FALLARON:
 u-a1b68e361fe3	AMC Series	vacío
