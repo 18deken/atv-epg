@@ -185,6 +185,8 @@ u-53afb39af89e	Sony	silueta
 u-2d7d6307a511	Fox One	silueta
 u-54e98c1b871c	Telehit Música Plus	silueta
 u-6ad4e5ab6048	KTLA 5 THE CW	silueta
+u-38009313a833	Nación Deportes 2	silueta
+u-b672ab2dc2e3	NBC San Diego 7	silueta
 
 FALLARON:
 u-a1b68e361fe3	AMC Series	vacío
