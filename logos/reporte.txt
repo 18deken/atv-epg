@@ -189,6 +189,7 @@ u-38009313a833	Nación Deportes 2	silueta
 u-b672ab2dc2e3	NBC San Diego 7	silueta
 u-f265f213ef9b	Canal 6 Multimedios	silueta
 u-5239ac6dabf7	Paramount Channel	silueta
+u-13f590fb77e9	Unimas Los Angeles	silueta
 
 FALLARON:
 u-a1b68e361fe3	AMC Series	vacío
