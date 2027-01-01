@@ -193,6 +193,7 @@ u-13f590fb77e9	Unimas Los Angeles	silueta
 u-f381b1392b67	De Película	silueta
 u-aa04200f18a3	NFL Network	silueta
 u-88c58a5a7ee5	Canal 22	silueta
+u-a2e4c2a466ad	24/7 Malcolm El De Medio	silueta
 
 FALLARON:
 u-a1b68e361fe3	AMC Series	vacío
