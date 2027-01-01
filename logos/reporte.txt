@@ -191,6 +191,7 @@ u-f265f213ef9b	Canal 6 Multimedios	silueta
 u-5239ac6dabf7	Paramount Channel	silueta
 u-13f590fb77e9	Unimas Los Angeles	silueta
 u-f381b1392b67	De Película	silueta
+u-aa04200f18a3	NFL Network	silueta
 
 FALLARON:
 u-a1b68e361fe3	AMC Series	vacío
